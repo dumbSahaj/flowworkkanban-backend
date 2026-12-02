@@ -1,7 +1,7 @@
 from sqlalchemy import Column, Integer, String
 from src.utils.db import Base
 
-def UserModel(Base):
+class UserModel(Base):
     __tablename__ = "user_table"
 
     id = Column(Integer, primary_key = True)

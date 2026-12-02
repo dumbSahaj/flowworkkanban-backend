@@ -7,7 +7,7 @@ import jwt
 from src.utils.settings import settings
 from datetime import datetime,timedelta
 from jwt.exceptions import InvalidTokenError
-from src.utils.mail import send_email
+
 
 
 password_hash = PasswordHash.recommended()
