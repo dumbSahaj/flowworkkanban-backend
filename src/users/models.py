@@ -1,0 +1,12 @@
+from sqlalchemy import Column, Integer, String
+from src.utils.db import Base
+
+def UserModel(Base):
+    __tablename__ = "user_table"
+
+    id = Column(Integer, primary_key = True)
+    name = Column(String)
+    username = Column(String,nullable = False)
+    enc_password = Column(String,nullable = False)
+    email = Column(String)
+    profession = Column(String)
